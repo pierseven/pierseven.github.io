@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ChatDock</title>
+<meta name="description" content="Privacy policy for ChatDock, a macOS app for Google Chat by Pier Seven.">
+<meta property="og:title" content="Privacy Policy — ChatDock">
+<meta property="og:description" content="Privacy policy for ChatDock, a macOS app for Google Chat by Pier Seven.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2336a264'/%3E%3Cpath d='M16 22a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H30l-8 7v-7a8 8 0 0 1-6-8V22Z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f6f5f2; --ink:#16181d; --muted:#5d636e; --line:#e3e1dc; --card:#fff;
+  --accent:#2a9256; --accent-ink:#fff; --soft:#e6f4eb;
+  --radius:18px; --maxw:1120px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --ink:#eef0f3; --muted:#9aa1ad; --line:#252932; --card:#171a20; --soft:#16271d; --accent:#4cc27a; }
+}
+*{box-sizing:border-box} html,body{margin:0}
+body{background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-mark{width:26px;height:26px;border-radius:7px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:700}
+nav.top a{color:var(--muted);margin-left:22px;font-size:15px}
+.hero{display:grid;grid-template-columns:1fr;gap:40px;padding:56px 0 24px;text-align:center}
+.app-icon{width:96px;height:96px;margin:0 auto;border-radius:22px;
+  background:linear-gradient(160deg,#4cc27a 0%,#36a264 55%,#25804c 100%);
+  box-shadow:0 12px 30px rgba(42,146,86,.35), inset 0 1px 0 rgba(255,255,255,.35);
+  display:grid;place-items:center}
+.app-icon svg{width:54px;height:54px}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 12px}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:640px;margin:0 auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:16px;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn:hover{text-decoration:none;border-color:var(--muted)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn svg{width:18px;height:18px}
+.note{font-size:13.5px;color:var(--muted);margin-top:14px}
+
+/* ---------- Mock window (fictional content) ---------- */
+.stage{position:relative;margin:48px auto 0;max-width:1120px}
+.win{border-radius:14px;overflow:hidden;background:#fff;color:#1f1f1f;text-align:left;
+  box-shadow:0 40px 80px -20px rgba(15,20,40,.35),0 0 0 1px rgba(0,0,0,.08)}
+.titlebar{height:40px;background:#2b2d31;display:flex;align-items:center;gap:8px;padding:0 14px;color:#d9dadc;font-size:13.5px;font-weight:600}
+.dot{width:12px;height:12px;border-radius:50%}
+.d1{background:#ff5f57}.d2{background:#febc2e}.d3{background:#28c840}
+.titlebar span{margin-left:10px}
+.app{display:grid;grid-template-columns:210px 1fr 1.15fr;height:500px;background:#f3f6fb}
+.desk .win{max-width:880px}
+.side{padding:14px 10px;font-size:13.5px;overflow:hidden}
+.newchat{background:#fff;border-radius:14px;padding:11px 14px;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12);margin:2px 4px 16px;display:flex;gap:10px;align-items:center}
+.sec{font-weight:600;color:#3c4043;margin:14px 8px 6px;font-size:12.5px}
+.item{display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:999px;color:#3c4043}
+.item.on{background:#d3e3fd;color:#0b57d0;font-weight:600}
+.item .count{margin-left:auto;font-size:11.5px;font-weight:700;color:#1f1f1f}
+.av{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:700;flex:none}
+.sq{border-radius:6px}
+.list{background:#fff;margin:10px 6px 10px 0;border-radius:16px;padding:16px 4px;overflow:hidden}
+.list h3{margin:0 14px 10px;font-size:20px;font-weight:500}
+.row{display:flex;gap:12px;padding:10px 14px;border-radius:10px}
+.row.sel{background:#eef3fd}
+.row .av{width:36px;height:36px;font-size:14px}
+.row .meta{flex:1;min-width:0}
+.row .n{display:flex;justify-content:space-between;font-size:13.5px;font-weight:600}
+.row .n small{font-weight:400;color:#5f6368}
+.row .p{font-size:12.5px;color:#5f6368;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.unread .p{color:#1f1f1f;font-weight:600}
+.conv{background:#fff;margin:10px 10px 10px 4px;border-radius:16px;display:flex;flex-direction:column;overflow:hidden}
+.conv-h{padding:14px 18px;border-bottom:1px solid #eceff3;display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px}
+.conv-h small{font-weight:400;color:#5f6368;font-size:12px;margin-left:auto}
+.msgs{flex:1;padding:16px 18px;display:flex;flex-direction:column;gap:14px;font-size:13.5px}
+.m{display:flex;gap:10px}
+.m .av{width:30px;height:30px;font-size:12px}
+.m b{font-size:13px} .m time{font-size:11.5px;color:#5f6368;margin-left:6px}
+.m p{margin:2px 0 0}
+.chip{display:inline-flex;gap:6px;align-items:center;margin-top:6px;padding:3px 9px;border-radius:999px;background:#eef3fd;font-size:12px}
+.compose{margin:0 14px 14px;padding:11px 16px;border-radius:999px;background:#f1f3f4;color:#5f6368;font-size:13px}
+
+/* ---------- Desktop scene: wallpaper, floating cards, Liquid Glass dock ---------- */
+.desk{position:relative;border-radius:28px;padding:64px 84px 120px;overflow:visible;
+  background:
+    radial-gradient(60% 70% at 12% 18%, #9be7b8 0%, transparent 60%),
+    radial-gradient(55% 65% at 88% 12%, #8fc9ff 0%, transparent 60%),
+    radial-gradient(70% 70% at 70% 95%, #c9b6ff 0%, transparent 60%),
+    radial-gradient(60% 60% at 20% 95%, #ffd59e 0%, transparent 60%),
+    linear-gradient(160deg,#dff3e8,#dfe8fb);}
+.float{position:absolute;z-index:3;border-radius:20px;background:#fff;color:#1f1f1f;text-align:left;
+  box-shadow:0 24px 50px -14px rgba(20,30,50,.35),0 0 0 1px rgba(0,0,0,.05)}
+.notif{top:30px;right:26px;width:310px;padding:13px 15px;display:flex;gap:11px;font-size:13px;
+  background:rgba(255,255,255,.72);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%)}
+.notif .mini{width:36px;height:36px;border-radius:10px;flex:none;background:linear-gradient(160deg,#4cc27a,#25804c);display:grid;place-items:center}
+.notif .mini svg{width:22px;height:22px}
+.notif b{display:block;font-size:13px} .notif small{color:#6b6f76;float:right;font-size:11.5px}
+.call{right:18px;bottom:150px;width:300px;padding:16px 18px 18px}
+.call-h{display:flex;align-items:center;justify-content:space-between;font-size:13.5px;font-weight:600;margin-bottom:14px}
+.call-h small{display:block;font-weight:400;color:#5f6368;font-size:12px}
+.call-h svg{width:18px;height:18px;color:#5f6368}
+.people{display:flex;justify-content:center;gap:12px;margin-bottom:16px}
+.people .av{width:48px;height:48px;font-size:16px;box-shadow:0 0 0 3px #fff,0 0 0 5px #7bd39c}
+.people .av:not(:first-child){box-shadow:none}
+.ctrls{display:flex;justify-content:center;gap:10px}
+.ctrls span{width:48px;height:36px;border-radius:999px;background:#eef1f4;display:grid;place-items:center;color:#3c4043}
+.ctrls span.off{background:#fce1e0;color:#c5221f}
+.ctrls span.end{background:#d93025;color:#fff;width:58px}
+.ctrls svg{width:18px;height:18px}
+.dock{position:absolute;z-index:4;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:12px;padding:10px 14px;border-radius:30px;
+  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.16));
+  backdrop-filter:blur(26px) saturate(190%);-webkit-backdrop-filter:blur(26px) saturate(190%);
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(255,255,255,.25),inset 0 0 22px rgba(255,255,255,.18),0 18px 40px -12px rgba(30,40,70,.35)}
+.dock::before{content:"";position:absolute;inset:1px 18px auto;height:45%;border-radius:30px 30px 60% 60%;
+  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));pointer-events:none}
+.dock i{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;position:relative;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 4px 10px -4px rgba(0,0,0,.3)}
+.dock i::after{content:"";position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,rgba(255,255,255,.35),rgba(255,255,255,0) 45%);pointer-events:none}
+.dock i svg{width:30px;height:30px}
+.dock .sep{width:1px;background:rgba(255,255,255,.6);margin:6px 2px;border-radius:1px}
+.dock .run::before{content:"";position:absolute;bottom:-7px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:rgba(30,30,40,.6)}
+.badge{position:absolute;z-index:2;top:-6px;right:-6px;background:#ff3b30;color:#fff;font-size:12px;font-weight:700;font-style:normal;
+  min-width:22px;height:22px;border-radius:999px;display:grid;place-items:center;padding:0 6px;box-shadow:0 0 0 2px rgba(255,255,255,.85)}
+@media (max-width:900px){
+  .desk{padding:40px 20px 110px}
+  .notif{right:12px;top:12px;width:250px}
+  .call{display:none}
+}
+.caption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:16px}
+
+/* ---------- Hero image ---------- */
+.hero-shot{margin:44px auto 0;max-width:1120px}
+.hero-shot img{display:block;width:100%;height:auto;border-radius:28px;box-shadow:0 40px 80px -30px rgba(30,40,80,.35)}
+
+/* ---------- Features ---------- */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:72px 0 24px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.f .ic{width:38px;height:38px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--accent);margin-bottom:14px}
+.f .ic svg{width:20px;height:20px}
+.f h3{margin:0 0 6px;font-size:17px;letter-spacing:-.01em}
+.f p{margin:0;color:var(--muted);font-size:15px}
+.band{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;margin:48px 0;padding:36px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.band h2{margin:0 0 8px;font-size:28px;letter-spacing:-.02em}
+.band p{margin:0;color:var(--muted)}
+.band ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font-size:15px}
+.band li{display:flex;gap:10px} .band li::before{content:"✓";color:var(--accent);font-weight:700}
+
+/* ---------- Settings showcase ---------- */
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:40px 0}
+.showcase img{width:100%;height:auto;max-width:460px;justify-self:center;filter:drop-shadow(0 30px 50px rgba(0,0,0,.35))}
+.showcase h2{font-size:clamp(28px,3.4vw,38px);letter-spacing:-.025em;line-height:1.1;margin:0 0 12px}
+.showcase p{color:var(--muted);margin:0 0 18px;font-size:17px}
+.showcase ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.showcase li{display:flex;gap:12px;font-size:15.5px}
+.showcase li b{display:block}
+.showcase li span{color:var(--muted)}
+.showcase li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:8px}
+@media (max-width:900px){ .showcase{grid-template-columns:1fr} }
+
+/* ---------- Text pages ---------- */
+.doc{max-width:720px;margin:24px auto 80px}
+.doc h1{font-size:40px;margin:24px 0 6px}
+.doc .updated{color:var(--muted);font-size:14px;margin-bottom:32px}
+.doc h2{font-size:20px;margin:34px 0 8px;letter-spacing:-.01em}
+.doc p,.doc li{color:var(--ink);font-size:16px}
+.doc .muted{color:var(--muted)}
+.doc .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin:18px 0}
+.todo{background:#fff4c2;color:#5c4500;border-radius:6px;padding:0 5px;font-size:.92em}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 2px;color:var(--muted)}
+
+footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--muted);margin-left:18px}
+footer a:first-child{margin-left:0}
+
+@media (max-width:900px){
+  .app{grid-template-columns:1fr 1.2fr}.side{display:none}
+  .features{grid-template-columns:1fr}.band{grid-template-columns:1fr}
+  .notif{right:8px;top:auto;bottom:70px;width:260px}
+}
+@media (max-width:620px){ .app{grid-template-columns:1fr;height:440px}.conv{display:none} nav.top a{margin-left:14px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><span class="brand-mark">P7</span>Pier Seven</a>
+    <nav class="top">
+      <a href="index.html#features">Features</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/pierseven/chatdock">GitHub</a>
+    </nav>
+  </header>
+</div>
+
+<main class="wrap"><article class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="updated">ChatDock for Mac · Last updated December 10, 2026</p>
+
+  <div class="box"><strong>In short:</strong> ChatDock does not collect, store or share any personal data. Your conversations go directly between your Mac and Google.</div>
+
+  <h2>What ChatDock is</h2>
+  <p>ChatDock is a macOS app that displays the Google Chat web app in its own window. It is published by Pier Seven and is not affiliated with Google.</p>
+
+  <h2>Data we collect</h2>
+  <p>None. ChatDock has no analytics, no advertising, no crash reporting sent to us and no user account. We have no server that receives your data.</p>
+
+  <h2>Your Google account and messages</h2>
+  <p>When you sign in, you sign in directly with Google. Your messages, contacts, files and calls are handled by Google under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. ChatDock does not read, copy or send them anywhere else.</p>
+
+  <h2>Data stored on your Mac</h2>
+  <p>To keep you signed in, ChatDock stores the web session (cookies and site data) locally on your Mac, as a web browser would. It never leaves your device. You can delete it by signing out or by removing the app and its data.</p>
+
+  <h2>Permissions</h2>
+  <p>macOS may ask for access to your microphone, camera or screen recording. These are only used when you start or join a call or share your screen, and you can revoke them at any time in System Settings › Privacy &amp; Security.</p>
+
+  <h2>Updates</h2>
+  <p>ChatDock may check GitHub for new versions. GitHub may receive your IP address as part of that request, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+  <h2>Children</h2>
+  <p>ChatDock is not directed at children and does not knowingly collect any data from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:support@pierseven.app">support@pierseven.app</a></p>
+</article></main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Pier Seven. ChatDock is open source under the MIT license.</span>
+    <span><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="legal.html">Legal notice</a></span>
+  </div>
+  <div class="wrap" style="margin-top:8px;font-size:12.5px">
+    <span>ChatDock is an independent project and is not affiliated with, endorsed or sponsored by Google LLC. Google Chat is a trademark of Google LLC.</span>
+  </div>
+</footer>
+</body>
+</html>
