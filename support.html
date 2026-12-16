@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.userjot.com; style-src 'self' 'unsafe-inline' https://cdn.userjot.com; font-src https://cdn.userjot.com; connect-src https://widget.userjot.com wss://widget.userjot.com https://collect.jotlens.com https://*.r2.cloudflarestorage.com data:; img-src 'self' https://media.userjot.com https://cdn.userjot.com https://*.r2.cloudflarestorage.com data: blob:; base-uri 'none'; form-action 'none'">
+<script type="module" src="support.js"></script>
 <title>Support — ChatDock</title>
 <meta name="description" content="Get help with ChatDock for Mac: FAQ, bug reports and contact.">
 <meta property="og:title" content="Support — ChatDock">
@@ -183,6 +186,16 @@ footer a:first-child{margin-left:0}
   .notif{right:8px;top:auto;bottom:70px;width:260px}
 }
 @media (max-width:620px){ .app{grid-template-columns:1fr;height:440px}.conv{display:none} nav.top a{margin-left:14px} }
+
+[hidden]{display:none!important}
+.support-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:18px 0 0}
+.support-actions button{font:inherit;font-weight:600;cursor:pointer}
+.support-actions button:disabled{opacity:.6;cursor:progress}
+.support-status:empty{display:none}
+.support-status{margin:12px 0 0;color:var(--muted)}
+.support-diagnostics pre{white-space:pre-wrap;overflow-wrap:anywhere}
+body[data-presentation="window"] :is(header.top,footer,.faq,.support-site-title){display:none}
+body[data-presentation="window"] main.wrap{padding-top:20px}
 </style>
 </head>
 <body>
@@ -198,14 +211,30 @@ footer a:first-child{margin-left:0}
 </div>
 
 <main class="wrap"><article class="doc">
-  <h1>Support</h1>
-  <p class="updated">ChatDock for Mac</p>
-
-  <div class="box">
-    <strong>Found a bug or have an idea?</strong> Open an issue on <a href="https://github.com/pierseven/chatdock/issues">GitHub</a>. You can also write to <a href="mailto:contact@dundermifflin.capital">contact@dundermifflin.capital</a>.
+  <div class="support-site-title">
+    <h1>Support</h1>
+    <p class="updated">ChatDock for Mac</p>
   </div>
 
-  <h2>Frequently asked questions</h2>
+  <section class="box" id="private-support" aria-labelledby="support-heading">
+    <h2 id="support-heading" data-text="title">Contact Support</h2>
+    <p data-text="introduction">Report a problem in a private message to the ChatDock team. Avoid sharing Google Chat messages, sign-in details, or other sensitive information.</p>
+    <div class="support-actions">
+      <button class="btn primary" type="button" id="support-launch" data-text="launch" hidden>Start a private message</button>
+      <a href="support.html" id="support-browser" target="_blank" rel="noopener noreferrer" data-text="browser" hidden>Open in browser</a>
+      <a href="mailto:contact@dundermifflin.capital" id="support-email" rel="noopener" data-text="email">Contact by email</a>
+      <a href="privacy.html" id="support-privacy" rel="noopener" data-text="privacy">Privacy</a>
+    </div>
+    <p class="support-status" id="support-status" role="status"></p>
+    <section class="support-diagnostics" id="support-diagnostics" aria-labelledby="support-diagnostics-heading" hidden>
+      <h3 id="support-diagnostics-heading" data-text="details">Technical details</h3>
+      <pre id="support-diagnostics-text"></pre>
+      <button class="btn" type="button" id="support-copy" data-text="copy">Copy technical details</button>
+    </section>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Frequently asked questions</h2>
   <details><summary>Does ChatDock run on Intel Macs?</summary><p>Not at the moment. ChatDock requires a Mac with Apple silicon (M1 or later) running macOS 13 or later.</p></details>
   <details><summary>How do I quit ChatDock completely?</summary><p>Closing the window keeps ChatDock running so you still get notifications. To quit, press ⌘Q or choose ChatDock › Quit.</p></details>
   <details><summary>I don't receive notifications.</summary><p>Check System Settings › Notifications › ChatDock, and make sure notifications are also enabled in Google Chat's own settings.</p></details>
@@ -214,6 +243,7 @@ footer a:first-child{margin-left:0}
   <details><summary>How do I start ChatDock when my Mac starts?</summary><p>Turn on the start-at-login option in ChatDock's settings.</p></details>
   <details><summary>How do I sign out or switch accounts?</summary><p>Click your profile picture in Google Chat and choose to sign out or add another account, as you would in a browser.</p></details>
   <details><summary>Is ChatDock made by Google?</summary><p>No. ChatDock is an independent, open-source project. It displays the official Google Chat web app and is not affiliated with Google.</p></details>
+  </section>
 </article></main>
 
 <footer>
